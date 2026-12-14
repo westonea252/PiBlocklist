@@ -1,0 +1,12 @@
+# Domain Filtering
+||apple.com^
+||icloud.com^
+||blizzard.com^
+||battle.net^
+||microsoft.com^
+||redditmail.com^
+||apps.mil^
+
+#Blizzard
+blzddist1-a.akamaihd.net
+blz-contentstack-assets.com

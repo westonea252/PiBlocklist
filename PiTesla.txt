@@ -1,4 +1,4 @@
 # Domain Filtering
-||tesla.com^
-||tesla.services^
+@@||tesla.com^
+@@||tesla.services^
 

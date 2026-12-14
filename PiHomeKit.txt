@@ -1,9 +1,9 @@
 # Domain Filtering
-||apple.com^
-||apple-dns.net^
-||apple-cloudkit.com^
-||icloud.com^
-||icloud-content.com^
-||akadns.net^
-||mzstatic.com^
-||cdn-static.com^
+@@||apple.com^
+@@||apple-dns.net^
+@@||apple-cloudkit.com^
+@@||icloud.com^
+@@||icloud-content.com^
+@@||akadns.net^
+@@||mzstatic.com^
+@@||cdn-static.com^

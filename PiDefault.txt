@@ -6,6 +6,9 @@
 @@||microsoft.com^
 @@||redditmail.com^
 @@||apps.mil^
+@@||benefeds.com^
+@@||fsafeds.com^
+@@||us.af.mil^
 
 #Blizzard
 blzddist1-a.akamaihd.net
